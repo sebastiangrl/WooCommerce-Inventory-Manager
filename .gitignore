@@ -1,0 +1,93 @@
+# WordPress Core Files
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+wp-content/backup-db/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+wp-content/blogs.dir/
+wp-content/upgrade/
+wp-sitemap.xml
+wp-sitemap.xsl
+
+# WordPress Cache Files
+*.log
+wp-content/cache/
+wp-content/backups/
+sitemap.xml
+sitemap.xml.gz
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Node.js and NPM
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Composer
+vendor/
+composer.lock
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build and Distribution
+/build/
+/dist/
+*.zip
+*.tar.gz
+
+# Temporary Files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Plugin Specific
+# Uncomment if you have these folders and don't want to track them
+# /assets/build/
+# /languages/*.pot
+
+# Development Tools
+.phpunit.result.cache
+/.phpcs.xml
+/phpunit.xml
+/tests/
+
+# Security Keys (never commit these!)
+wp-config-local.php
+local-config.php
+.htaccess
+
+# Backup Files
+*.bak
+*.backup
+*-backup
+backup-*
+
+# Error Logs
+error_log
+debug.log
